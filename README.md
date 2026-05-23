@@ -1,4 +1,15 @@
-## Hi there 👋
+# kndlab
+
+Database Engineer / SQL Tuning / DBA
+
+## Interests
+
+- PostgreSQL
+- MySQL
+- SQL optimization
+- Docker
+- AI-assisted DBA
+- OSS
 
 <!--
 **kndlab/kndlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
